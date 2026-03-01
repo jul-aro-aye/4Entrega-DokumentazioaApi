@@ -1,0 +1,900 @@
+{
+  "source_base_path": "C:/Users/Mirari/Desktop/Multiplataforma/2Kurtxoa/Interfazeen_garapena/ApiDocfx/ApiDokumentazioaEnv",
+  "xrefmap": "xrefmap.yml",
+  "files": [
+    {
+      "type": "Resource",
+      "output": {
+        "resource": {
+          "relative_path": "index.json"
+        }
+      }
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/API.Controllers.ErabiltzaileaController.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/API.Controllers.ErabiltzaileaController.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "API.Controllers.ErabiltzaileaController",
+      "Summary": null
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/API.Controllers.ErreserbaMahaiakController.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/API.Controllers.ErreserbaMahaiakController.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "API.Controllers.ErreserbaMahaiakController",
+      "Summary": null
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/API.Controllers.ErreserbakController.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/API.Controllers.ErreserbakController.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "API.Controllers.ErreserbakController",
+      "Summary": null
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/API.Controllers.EskaeraCreateDto.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/API.Controllers.EskaeraCreateDto.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "API.Controllers.EskaeraCreateDto",
+      "Summary": null
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/API.Controllers.EskaeraDetailDto.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/API.Controllers.EskaeraDetailDto.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "API.Controllers.EskaeraDetailDto",
+      "Summary": null
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/API.Controllers.EskaeraDto.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/API.Controllers.EskaeraDto.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "API.Controllers.EskaeraDto",
+      "Summary": null
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/API.Controllers.EskaeraOsagaiaCreateDto.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/API.Controllers.EskaeraOsagaiaCreateDto.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "API.Controllers.EskaeraOsagaiaCreateDto",
+      "Summary": null
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/API.Controllers.EskaeraOsagaiaDto.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/API.Controllers.EskaeraOsagaiaDto.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "API.Controllers.EskaeraOsagaiaDto",
+      "Summary": null
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/API.Controllers.EskaeraUpdateDto.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/API.Controllers.EskaeraUpdateDto.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "API.Controllers.EskaeraUpdateDto",
+      "Summary": null
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/API.Controllers.EskaerakController.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/API.Controllers.EskaerakController.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "API.Controllers.EskaerakController",
+      "Summary": null
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/API.Controllers.FakturakController.SortuFakturaDto.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/API.Controllers.FakturakController.SortuFakturaDto.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "API.Controllers.FakturakController.SortuFakturaDto",
+      "Summary": null
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/API.Controllers.FakturakController.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/API.Controllers.FakturakController.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "API.Controllers.FakturakController",
+      "Summary": null
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/API.Controllers.HornitzaileDto.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/API.Controllers.HornitzaileDto.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "API.Controllers.HornitzaileDto",
+      "Summary": null
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/API.Controllers.HornitzaileakController.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/API.Controllers.HornitzaileakController.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "API.Controllers.HornitzaileakController",
+      "Summary": null
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/API.Controllers.KajaController.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/API.Controllers.KajaController.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "API.Controllers.KajaController",
+      "Summary": null
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/API.Controllers.KategoriakController.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/API.Controllers.KategoriakController.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "API.Controllers.KategoriakController",
+      "Summary": null
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/API.Controllers.KomandakController.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/API.Controllers.KomandakController.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "API.Controllers.KomandakController",
+      "Summary": null
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/API.Controllers.LangileaController.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/API.Controllers.LangileaController.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "API.Controllers.LangileaController",
+      "Summary": null
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/API.Controllers.LanpostuaController.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/API.Controllers.LanpostuaController.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "API.Controllers.LanpostuaController",
+      "Summary": null
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/API.Controllers.LoginController.LoginRequest.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/API.Controllers.LoginController.LoginRequest.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "API.Controllers.LoginController.LoginRequest",
+      "Summary": null
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/API.Controllers.LoginController.LoginResponse.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/API.Controllers.LoginController.LoginResponse.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "API.Controllers.LoginController.LoginResponse",
+      "Summary": null
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/API.Controllers.LoginController.UserInfo.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/API.Controllers.LoginController.UserInfo.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "API.Controllers.LoginController.UserInfo",
+      "Summary": null
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/API.Controllers.LoginController.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/API.Controllers.LoginController.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "API.Controllers.LoginController",
+      "Summary": null
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/API.Controllers.MahaiakController.ComandaSessionRequest.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/API.Controllers.MahaiakController.ComandaSessionRequest.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "API.Controllers.MahaiakController.ComandaSessionRequest",
+      "Summary": null
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/API.Controllers.MahaiakController.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/API.Controllers.MahaiakController.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "API.Controllers.MahaiakController",
+      "Summary": null
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/API.Controllers.OccupiedInfo.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/API.Controllers.OccupiedInfo.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "API.Controllers.OccupiedInfo",
+      "Summary": null
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/API.Controllers.OsagaiaDto.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/API.Controllers.OsagaiaDto.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "API.Controllers.OsagaiaDto",
+      "Summary": null
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/API.Controllers.OsagaiaHornitzaileDto.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/API.Controllers.OsagaiaHornitzaileDto.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "API.Controllers.OsagaiaHornitzaileDto",
+      "Summary": null
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/API.Controllers.OsagaiaHornitzaileaController.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/API.Controllers.OsagaiaHornitzaileaController.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "API.Controllers.OsagaiaHornitzaileaController",
+      "Summary": null
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/API.Controllers.OsagaiaHornitzaileaDto.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/API.Controllers.OsagaiaHornitzaileaDto.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "API.Controllers.OsagaiaHornitzaileaDto",
+      "Summary": null
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/API.Controllers.OsagaiakController.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/API.Controllers.OsagaiakController.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "API.Controllers.OsagaiakController",
+      "Summary": null
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/API.Controllers.PlaterakController.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/API.Controllers.PlaterakController.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "API.Controllers.PlaterakController",
+      "Summary": null
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/API.Controllers.PlaterakOsagaiakController.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/API.Controllers.PlaterakOsagaiakController.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "API.Controllers.PlaterakOsagaiakController",
+      "Summary": null
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/API.Controllers.StockUpdateDto.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/API.Controllers.StockUpdateDto.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "API.Controllers.StockUpdateDto",
+      "Summary": null
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/API.Controllers.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/API.Controllers.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "API.Controllers",
+      "Summary": null
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/API.DTO.ErreserbaDto.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/API.DTO.ErreserbaDto.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "API.DTO.ErreserbaDto",
+      "Summary": "<p sourcefile=\"api/API.DTO.ErreserbaDto.yml\" sourcestartlinenumber=\"1\">Erreserba baten oinarrizko datuak eramateko erabiltzen den DTO sinplea.</p>\n"
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/API.DTO.FakturaDto.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/API.DTO.FakturaDto.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "API.DTO.FakturaDto",
+      "Summary": "<p sourcefile=\"api/API.DTO.FakturaDto.yml\" sourcestartlinenumber=\"1\">Faktura baten oinarrizko datuak eramateko erabiltzen den DTO sinplea.</p>\n"
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/API.DTO.FakturaRefDto.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/API.DTO.FakturaRefDto.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "API.DTO.FakturaRefDto",
+      "Summary": "<p sourcefile=\"api/API.DTO.FakturaRefDto.yml\" sourcestartlinenumber=\"1\">Faktura baten identifikatzaile sinplea eramateko DTOa.</p>\n"
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/API.DTO.KategoriaDto.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/API.DTO.KategoriaDto.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "API.DTO.KategoriaDto",
+      "Summary": "<p sourcefile=\"api/API.DTO.KategoriaDto.yml\" sourcestartlinenumber=\"1\">Kategoria baten oinarrizko informazioa eramateko erabiltzen den DTO sinplea.</p>\n"
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/API.DTO.KategoriaRefDto.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/API.DTO.KategoriaRefDto.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "API.DTO.KategoriaRefDto",
+      "Summary": "<p sourcefile=\"api/API.DTO.KategoriaRefDto.yml\" sourcestartlinenumber=\"1\">Kategoria baten identifikatzaile sinplea eramateko DTOa.</p>\n"
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/API.DTO.KomandaDto.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/API.DTO.KomandaDto.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "API.DTO.KomandaDto",
+      "Summary": "<p sourcefile=\"api/API.DTO.KomandaDto.yml\" sourcestartlinenumber=\"1\">Komanda baten informazio osoa ordezkatzen duen DTOa, plater eta faktura erreferentziekin.</p>\n"
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/API.DTO.KomandaInfoDto.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/API.DTO.KomandaInfoDto.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "API.DTO.KomandaInfoDto",
+      "Summary": "<p sourcefile=\"api/API.DTO.KomandaInfoDto.yml\" sourcestartlinenumber=\"1\">Komanda baten informazio zabala biltzen duen DTOa, faktura eta bezero datuekin.</p>\n"
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/API.DTO.KomandaSortuDto.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/API.DTO.KomandaSortuDto.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "API.DTO.KomandaSortuDto",
+      "Summary": "<p sourcefile=\"api/API.DTO.KomandaSortuDto.yml\" sourcestartlinenumber=\"1\">Komanda berria sortzeko behar diren datuak biltzen dituen DTO sinplea.</p>\n"
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/API.DTO.MahaiCreateDto.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/API.DTO.MahaiCreateDto.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "API.DTO.MahaiCreateDto",
+      "Summary": "<p sourcefile=\"api/API.DTO.MahaiCreateDto.yml\" sourcestartlinenumber=\"1\">Mahai berriak sortzeko behar diren datuak biltzen dituen DTO sinplea.</p>\n"
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/API.DTO.MahaiDto.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/API.DTO.MahaiDto.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "API.DTO.MahaiDto",
+      "Summary": "<p sourcefile=\"api/API.DTO.MahaiDto.yml\" sourcestartlinenumber=\"1\">Mahaien egoera eta konfigurazioari buruzko oinarrizko datuak eramateko erabiltzen den DTOa.</p>\n"
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/API.DTO.MahaiUpdateDto.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/API.DTO.MahaiUpdateDto.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "API.DTO.MahaiUpdateDto",
+      "Summary": "<p sourcefile=\"api/API.DTO.MahaiUpdateDto.yml\" sourcestartlinenumber=\"1\">Mahai baten datuak eguneratzeko erabiltzen den DTOa.</p>\n"
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/API.DTO.OharrakUpdateDto.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/API.DTO.OharrakUpdateDto.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "API.DTO.OharrakUpdateDto",
+      "Summary": "<p sourcefile=\"api/API.DTO.OharrakUpdateDto.yml\" sourcestartlinenumber=\"1\">Komanda baten oharrak eguneratzeko erabiltzen den DTO sinplea.</p>\n"
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/API.DTO.OsagaiDto.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/API.DTO.OsagaiDto.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "API.DTO.OsagaiDto",
+      "Summary": "<p sourcefile=\"api/API.DTO.OsagaiDto.yml\" sourcestartlinenumber=\"1\">Plater baten osagai baten identifikatzailea eta behar den kopurua eramateko DTOa.</p>\n"
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/API.DTO.PlateraDesaktibatuDto.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/API.DTO.PlateraDesaktibatuDto.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "API.DTO.PlateraDesaktibatuDto",
+      "Summary": "<p sourcefile=\"api/API.DTO.PlateraDesaktibatuDto.yml\" sourcestartlinenumber=\"1\">Plater bat desaktibatzeko edo bere egoera aldatzeko erabiltzen den DTOa.</p>\n"
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/API.DTO.PlateraPostDto.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/API.DTO.PlateraPostDto.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "API.DTO.PlateraPostDto",
+      "Summary": "<p sourcefile=\"api/API.DTO.PlateraPostDto.yml\" sourcestartlinenumber=\"1\">Plater berria sortzeko behar diren datuak biltzen dituen DTO sinplea.</p>\n"
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/API.DTO.PlateraPutDto.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/API.DTO.PlateraPutDto.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "API.DTO.PlateraPutDto",
+      "Summary": "<p sourcefile=\"api/API.DTO.PlateraPutDto.yml\" sourcestartlinenumber=\"1\">Plater baten datuak eguneratzeko erabiltzen den DTOa, kategoriaren eta osagaien informazioarekin.</p>\n"
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/API.DTO.PlaterakDto.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/API.DTO.PlaterakDto.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "API.DTO.PlaterakDto",
+      "Summary": "<p sourcefile=\"api/API.DTO.PlaterakDto.yml\" sourcestartlinenumber=\"1\">Plater baten datu orokorrak eramateko erabiltzen den DTOa, prezioa, stocka eta kategoriaren informazioa barne.</p>\n"
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/API.DTO.PlaterakOsagaiaDto.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/API.DTO.PlaterakOsagaiaDto.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "API.DTO.PlaterakOsagaiaDto",
+      "Summary": "<p sourcefile=\"api/API.DTO.PlaterakOsagaiaDto.yml\" sourcestartlinenumber=\"1\">Plater baten eta bere osagaiaren arteko loturaren datuak eramateko erabiltzen den DTOa.</p>\n"
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/API.DTO.PlaterakRefDto.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/API.DTO.PlaterakRefDto.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "API.DTO.PlaterakRefDto",
+      "Summary": "<p sourcefile=\"api/API.DTO.PlaterakRefDto.yml\" sourcestartlinenumber=\"1\">Plater baten identifikatzaile sinplea eramateko DTOa.</p>\n"
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/API.DTO.StockAldaketaDto.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/API.DTO.StockAldaketaDto.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "API.DTO.StockAldaketaDto",
+      "Summary": "<p sourcefile=\"api/API.DTO.StockAldaketaDto.yml\" sourcestartlinenumber=\"1\">Plater baten stock aldaketa adierazteko erabiltzen den DTO sinplea.</p>\n"
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/API.DTO.StockEguneratuDto.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/API.DTO.StockEguneratuDto.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "API.DTO.StockEguneratuDto",
+      "Summary": "<p sourcefile=\"api/API.DTO.StockEguneratuDto.yml\" sourcestartlinenumber=\"1\">Plater baten stock kopurua eguneratzeko erabiltzen den DTOa.</p>\n"
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/API.DTO.TableSessionDto.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/API.DTO.TableSessionDto.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "API.DTO.TableSessionDto",
+      "Summary": "<p sourcefile=\"api/API.DTO.TableSessionDto.yml\" sourcestartlinenumber=\"1\">Mahaien saio edo erabilera egoerari buruzko informazio bateratua biltzen duen DTOa,\nerreserba, faktura eta txandaren datuak barne.</p>\n"
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/API.DTO.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/API.DTO.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "API.DTO",
+      "Summary": null
+    },
+    {
+      "type": "Toc",
+      "source_relative_path": "api/toc.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/toc.html"
+        },
+        ".json": {
+          "relative_path": "api/toc.json"
+        }
+      },
+      "version": ""
+    },
+    {
+      "type": "Conceptual",
+      "source_relative_path": "docs/Hasiera.md",
+      "output": {
+        ".html": {
+          "relative_path": "docs/Hasiera.html"
+        }
+      },
+      "version": ""
+    },
+    {
+      "type": "Conceptual",
+      "source_relative_path": "docs/Zertarako.md",
+      "output": {
+        ".html": {
+          "relative_path": "docs/Zertarako.html"
+        }
+      },
+      "version": ""
+    },
+    {
+      "type": "Toc",
+      "source_relative_path": "docs/toc.yml",
+      "output": {
+        ".html": {
+          "relative_path": "docs/toc.html"
+        },
+        ".json": {
+          "relative_path": "docs/toc.json"
+        }
+      },
+      "version": ""
+    },
+    {
+      "type": "Conceptual",
+      "source_relative_path": "index.md",
+      "output": {
+        ".html": {
+          "relative_path": "index.html"
+        }
+      },
+      "version": ""
+    },
+    {
+      "type": "Toc",
+      "source_relative_path": "toc.yml",
+      "output": {
+        ".html": {
+          "relative_path": "toc.html"
+        },
+        ".json": {
+          "relative_path": "toc.json"
+        }
+      },
+      "version": ""
+    }
+  ],
+  "groups": [
+    {
+      "xrefmap": "xrefmap.yml"
+    }
+  ]
+}

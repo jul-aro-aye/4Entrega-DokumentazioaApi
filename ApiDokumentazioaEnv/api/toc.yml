@@ -1,0 +1,176 @@
+### YamlMime:TableOfContent
+items:
+- uid: API.Controllers
+  name: API.Controllers
+  type: Namespace
+  items:
+  - uid: API.Controllers.ErabiltzaileaController
+    name: ErabiltzaileaController
+    type: Class
+  - uid: API.Controllers.ErreserbaMahaiakController
+    name: ErreserbaMahaiakController
+    type: Class
+  - uid: API.Controllers.ErreserbakController
+    name: ErreserbakController
+    type: Class
+  - uid: API.Controllers.EskaeraCreateDto
+    name: EskaeraCreateDto
+    type: Class
+  - uid: API.Controllers.EskaeraDetailDto
+    name: EskaeraDetailDto
+    type: Class
+  - uid: API.Controllers.EskaeraDto
+    name: EskaeraDto
+    type: Class
+  - uid: API.Controllers.EskaeraOsagaiaCreateDto
+    name: EskaeraOsagaiaCreateDto
+    type: Class
+  - uid: API.Controllers.EskaeraOsagaiaDto
+    name: EskaeraOsagaiaDto
+    type: Class
+  - uid: API.Controllers.EskaeraUpdateDto
+    name: EskaeraUpdateDto
+    type: Class
+  - uid: API.Controllers.EskaerakController
+    name: EskaerakController
+    type: Class
+  - uid: API.Controllers.FakturakController
+    name: FakturakController
+    type: Class
+  - uid: API.Controllers.FakturakController.SortuFakturaDto
+    name: FakturakController.SortuFakturaDto
+    type: Class
+  - uid: API.Controllers.HornitzaileDto
+    name: HornitzaileDto
+    type: Class
+  - uid: API.Controllers.HornitzaileakController
+    name: HornitzaileakController
+    type: Class
+  - uid: API.Controllers.KajaController
+    name: KajaController
+    type: Class
+  - uid: API.Controllers.KategoriakController
+    name: KategoriakController
+    type: Class
+  - uid: API.Controllers.KomandakController
+    name: KomandakController
+    type: Class
+  - uid: API.Controllers.LangileaController
+    name: LangileaController
+    type: Class
+  - uid: API.Controllers.LanpostuaController
+    name: LanpostuaController
+    type: Class
+  - uid: API.Controllers.LoginController
+    name: LoginController
+    type: Class
+  - uid: API.Controllers.LoginController.LoginRequest
+    name: LoginController.LoginRequest
+    type: Class
+  - uid: API.Controllers.LoginController.LoginResponse
+    name: LoginController.LoginResponse
+    type: Class
+  - uid: API.Controllers.LoginController.UserInfo
+    name: LoginController.UserInfo
+    type: Class
+  - uid: API.Controllers.MahaiakController
+    name: MahaiakController
+    type: Class
+  - uid: API.Controllers.MahaiakController.ComandaSessionRequest
+    name: MahaiakController.ComandaSessionRequest
+    type: Class
+  - uid: API.Controllers.OccupiedInfo
+    name: OccupiedInfo
+    type: Class
+  - uid: API.Controllers.OsagaiaDto
+    name: OsagaiaDto
+    type: Class
+  - uid: API.Controllers.OsagaiaHornitzaileaController
+    name: OsagaiaHornitzaileaController
+    type: Class
+  - uid: API.Controllers.OsagaiaHornitzaileaDto
+    name: OsagaiaHornitzaileaDto
+    type: Class
+  - uid: API.Controllers.OsagaiakController
+    name: OsagaiakController
+    type: Class
+  - uid: API.Controllers.PlaterakController
+    name: PlaterakController
+    type: Class
+  - uid: API.Controllers.PlaterakOsagaiakController
+    name: PlaterakOsagaiakController
+    type: Class
+  - uid: API.Controllers.StockUpdateDto
+    name: StockUpdateDto
+    type: Class
+- uid: API.DTO
+  name: API.DTO
+  type: Namespace
+  items:
+  - uid: API.DTO.ErreserbaDto
+    name: ErreserbaDto
+    type: Class
+  - uid: API.DTO.FakturaDto
+    name: FakturaDto
+    type: Class
+  - uid: API.DTO.FakturaRefDto
+    name: FakturaRefDto
+    type: Class
+  - uid: API.DTO.KategoriaDto
+    name: KategoriaDto
+    type: Class
+  - uid: API.DTO.KategoriaRefDto
+    name: KategoriaRefDto
+    type: Class
+  - uid: API.DTO.KomandaDto
+    name: KomandaDto
+    type: Class
+  - uid: API.DTO.KomandaInfoDto
+    name: KomandaInfoDto
+    type: Class
+  - uid: API.DTO.KomandaSortuDto
+    name: KomandaSortuDto
+    type: Class
+  - uid: API.DTO.MahaiCreateDto
+    name: MahaiCreateDto
+    type: Class
+  - uid: API.DTO.MahaiDto
+    name: MahaiDto
+    type: Class
+  - uid: API.DTO.MahaiUpdateDto
+    name: MahaiUpdateDto
+    type: Class
+  - uid: API.DTO.OharrakUpdateDto
+    name: OharrakUpdateDto
+    type: Class
+  - uid: API.DTO.OsagaiDto
+    name: OsagaiDto
+    type: Class
+  - uid: API.DTO.PlateraDesaktibatuDto
+    name: PlateraDesaktibatuDto
+    type: Class
+  - uid: API.DTO.PlateraPostDto
+    name: PlateraPostDto
+    type: Class
+  - uid: API.DTO.PlateraPutDto
+    name: PlateraPutDto
+    type: Class
+  - uid: API.DTO.PlaterakDto
+    name: PlaterakDto
+    type: Class
+  - uid: API.DTO.PlaterakOsagaiaDto
+    name: PlaterakOsagaiaDto
+    type: Class
+  - uid: API.DTO.PlaterakRefDto
+    name: PlaterakRefDto
+    type: Class
+  - uid: API.DTO.StockAldaketaDto
+    name: StockAldaketaDto
+    type: Class
+  - uid: API.DTO.StockEguneratuDto
+    name: StockEguneratuDto
+    type: Class
+  - uid: API.DTO.TableSessionDto
+    name: TableSessionDto
+    type: Class
+memberLayout: SamePage

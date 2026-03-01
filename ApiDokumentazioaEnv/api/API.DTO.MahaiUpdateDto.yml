@@ -1,0 +1,419 @@
+### YamlMime:ManagedReference
+items:
+- uid: API.DTO.MahaiUpdateDto
+  commentId: T:API.DTO.MahaiUpdateDto
+  id: MahaiUpdateDto
+  parent: API.DTO
+  children:
+  - API.DTO.MahaiUpdateDto.Id
+  - API.DTO.MahaiUpdateDto.MahaiZenbakia
+  - API.DTO.MahaiUpdateDto.PertsonaMax
+  langs:
+  - csharp
+  - vb
+  name: MahaiUpdateDto
+  nameWithType: MahaiUpdateDto
+  fullName: API.DTO.MahaiUpdateDto
+  type: Class
+  source:
+    remote:
+      path: DTO/MahaiDto.cs
+      branch: master
+      repo: https://github.com/Alain-Afonso-Redondo/4Entrega-APIDokumentazioa.git
+    id: MahaiUpdateDto
+    path: ../4Entrega-APIDokumentazioa/DTO/MahaiDto.cs
+    startLine: 28
+  assemblies:
+  - API
+  namespace: API.DTO
+  summary: Mahai baten datuak eguneratzeko erabiltzen den DTOa.
+  example: []
+  syntax:
+    content: public class MahaiUpdateDto
+    content.vb: Public Class MahaiUpdateDto
+  inheritance:
+  - System.Object
+  inheritedMembers:
+  - System.Object.Equals(System.Object)
+  - System.Object.Equals(System.Object,System.Object)
+  - System.Object.GetHashCode
+  - System.Object.GetType
+  - System.Object.MemberwiseClone
+  - System.Object.ReferenceEquals(System.Object,System.Object)
+  - System.Object.ToString
+- uid: API.DTO.MahaiUpdateDto.Id
+  commentId: P:API.DTO.MahaiUpdateDto.Id
+  id: Id
+  parent: API.DTO.MahaiUpdateDto
+  langs:
+  - csharp
+  - vb
+  name: Id
+  nameWithType: MahaiUpdateDto.Id
+  fullName: API.DTO.MahaiUpdateDto.Id
+  type: Property
+  source:
+    remote:
+      path: DTO/MahaiDto.cs
+      branch: master
+      repo: https://github.com/Alain-Afonso-Redondo/4Entrega-APIDokumentazioa.git
+    id: Id
+    path: ../4Entrega-APIDokumentazioa/DTO/MahaiDto.cs
+    startLine: 30
+  assemblies:
+  - API
+  namespace: API.DTO
+  syntax:
+    content: public int Id { get; set; }
+    parameters: []
+    return:
+      type: System.Int32
+    content.vb: Public Property Id As Integer
+  overload: API.DTO.MahaiUpdateDto.Id*
+- uid: API.DTO.MahaiUpdateDto.MahaiZenbakia
+  commentId: P:API.DTO.MahaiUpdateDto.MahaiZenbakia
+  id: MahaiZenbakia
+  parent: API.DTO.MahaiUpdateDto
+  langs:
+  - csharp
+  - vb
+  name: MahaiZenbakia
+  nameWithType: MahaiUpdateDto.MahaiZenbakia
+  fullName: API.DTO.MahaiUpdateDto.MahaiZenbakia
+  type: Property
+  source:
+    remote:
+      path: DTO/MahaiDto.cs
+      branch: master
+      repo: https://github.com/Alain-Afonso-Redondo/4Entrega-APIDokumentazioa.git
+    id: MahaiZenbakia
+    path: ../4Entrega-APIDokumentazioa/DTO/MahaiDto.cs
+    startLine: 31
+  assemblies:
+  - API
+  namespace: API.DTO
+  syntax:
+    content: public int MahaiZenbakia { get; set; }
+    parameters: []
+    return:
+      type: System.Int32
+    content.vb: Public Property MahaiZenbakia As Integer
+  overload: API.DTO.MahaiUpdateDto.MahaiZenbakia*
+- uid: API.DTO.MahaiUpdateDto.PertsonaMax
+  commentId: P:API.DTO.MahaiUpdateDto.PertsonaMax
+  id: PertsonaMax
+  parent: API.DTO.MahaiUpdateDto
+  langs:
+  - csharp
+  - vb
+  name: PertsonaMax
+  nameWithType: MahaiUpdateDto.PertsonaMax
+  fullName: API.DTO.MahaiUpdateDto.PertsonaMax
+  type: Property
+  source:
+    remote:
+      path: DTO/MahaiDto.cs
+      branch: master
+      repo: https://github.com/Alain-Afonso-Redondo/4Entrega-APIDokumentazioa.git
+    id: PertsonaMax
+    path: ../4Entrega-APIDokumentazioa/DTO/MahaiDto.cs
+    startLine: 32
+  assemblies:
+  - API
+  namespace: API.DTO
+  syntax:
+    content: public int PertsonaMax { get; set; }
+    parameters: []
+    return:
+      type: System.Int32
+    content.vb: Public Property PertsonaMax As Integer
+  overload: API.DTO.MahaiUpdateDto.PertsonaMax*
+references:
+- uid: API.DTO
+  commentId: N:API.DTO
+  href: API.html
+  name: API.DTO
+  nameWithType: API.DTO
+  fullName: API.DTO
+  spec.csharp:
+  - uid: API
+    name: API
+    href: API.html
+  - name: .
+  - uid: API.DTO
+    name: DTO
+    href: API.DTO.html
+  spec.vb:
+  - uid: API
+    name: API
+    href: API.html
+  - name: .
+  - uid: API.DTO
+    name: DTO
+    href: API.DTO.html
+- uid: System.Object
+  commentId: T:System.Object
+  parent: System
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.object
+  name: object
+  nameWithType: object
+  fullName: object
+  nameWithType.vb: Object
+  fullName.vb: Object
+  name.vb: Object
+- uid: System.Object.Equals(System.Object)
+  commentId: M:System.Object.Equals(System.Object)
+  parent: System.Object
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.object.equals#system-object-equals(system-object)
+  name: Equals(object)
+  nameWithType: object.Equals(object)
+  fullName: object.Equals(object)
+  nameWithType.vb: Object.Equals(Object)
+  fullName.vb: Object.Equals(Object)
+  name.vb: Equals(Object)
+  spec.csharp:
+  - uid: System.Object.Equals(System.Object)
+    name: Equals
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object.equals#system-object-equals(system-object)
+  - name: (
+  - uid: System.Object
+    name: object
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object
+  - name: )
+  spec.vb:
+  - uid: System.Object.Equals(System.Object)
+    name: Equals
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object.equals#system-object-equals(system-object)
+  - name: (
+  - uid: System.Object
+    name: Object
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object
+  - name: )
+- uid: System.Object.Equals(System.Object,System.Object)
+  commentId: M:System.Object.Equals(System.Object,System.Object)
+  parent: System.Object
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.object.equals#system-object-equals(system-object-system-object)
+  name: Equals(object, object)
+  nameWithType: object.Equals(object, object)
+  fullName: object.Equals(object, object)
+  nameWithType.vb: Object.Equals(Object, Object)
+  fullName.vb: Object.Equals(Object, Object)
+  name.vb: Equals(Object, Object)
+  spec.csharp:
+  - uid: System.Object.Equals(System.Object,System.Object)
+    name: Equals
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object.equals#system-object-equals(system-object-system-object)
+  - name: (
+  - uid: System.Object
+    name: object
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object
+  - name: ','
+  - name: " "
+  - uid: System.Object
+    name: object
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object
+  - name: )
+  spec.vb:
+  - uid: System.Object.Equals(System.Object,System.Object)
+    name: Equals
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object.equals#system-object-equals(system-object-system-object)
+  - name: (
+  - uid: System.Object
+    name: Object
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object
+  - name: ','
+  - name: " "
+  - uid: System.Object
+    name: Object
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object
+  - name: )
+- uid: System.Object.GetHashCode
+  commentId: M:System.Object.GetHashCode
+  parent: System.Object
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.object.gethashcode
+  name: GetHashCode()
+  nameWithType: object.GetHashCode()
+  fullName: object.GetHashCode()
+  nameWithType.vb: Object.GetHashCode()
+  fullName.vb: Object.GetHashCode()
+  spec.csharp:
+  - uid: System.Object.GetHashCode
+    name: GetHashCode
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object.gethashcode
+  - name: (
+  - name: )
+  spec.vb:
+  - uid: System.Object.GetHashCode
+    name: GetHashCode
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object.gethashcode
+  - name: (
+  - name: )
+- uid: System.Object.GetType
+  commentId: M:System.Object.GetType
+  parent: System.Object
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.object.gettype
+  name: GetType()
+  nameWithType: object.GetType()
+  fullName: object.GetType()
+  nameWithType.vb: Object.GetType()
+  fullName.vb: Object.GetType()
+  spec.csharp:
+  - uid: System.Object.GetType
+    name: GetType
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object.gettype
+  - name: (
+  - name: )
+  spec.vb:
+  - uid: System.Object.GetType
+    name: GetType
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object.gettype
+  - name: (
+  - name: )
+- uid: System.Object.MemberwiseClone
+  commentId: M:System.Object.MemberwiseClone
+  parent: System.Object
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.object.memberwiseclone
+  name: MemberwiseClone()
+  nameWithType: object.MemberwiseClone()
+  fullName: object.MemberwiseClone()
+  nameWithType.vb: Object.MemberwiseClone()
+  fullName.vb: Object.MemberwiseClone()
+  spec.csharp:
+  - uid: System.Object.MemberwiseClone
+    name: MemberwiseClone
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object.memberwiseclone
+  - name: (
+  - name: )
+  spec.vb:
+  - uid: System.Object.MemberwiseClone
+    name: MemberwiseClone
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object.memberwiseclone
+  - name: (
+  - name: )
+- uid: System.Object.ReferenceEquals(System.Object,System.Object)
+  commentId: M:System.Object.ReferenceEquals(System.Object,System.Object)
+  parent: System.Object
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.object.referenceequals
+  name: ReferenceEquals(object, object)
+  nameWithType: object.ReferenceEquals(object, object)
+  fullName: object.ReferenceEquals(object, object)
+  nameWithType.vb: Object.ReferenceEquals(Object, Object)
+  fullName.vb: Object.ReferenceEquals(Object, Object)
+  name.vb: ReferenceEquals(Object, Object)
+  spec.csharp:
+  - uid: System.Object.ReferenceEquals(System.Object,System.Object)
+    name: ReferenceEquals
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object.referenceequals
+  - name: (
+  - uid: System.Object
+    name: object
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object
+  - name: ','
+  - name: " "
+  - uid: System.Object
+    name: object
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object
+  - name: )
+  spec.vb:
+  - uid: System.Object.ReferenceEquals(System.Object,System.Object)
+    name: ReferenceEquals
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object.referenceequals
+  - name: (
+  - uid: System.Object
+    name: Object
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object
+  - name: ','
+  - name: " "
+  - uid: System.Object
+    name: Object
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object
+  - name: )
+- uid: System.Object.ToString
+  commentId: M:System.Object.ToString
+  parent: System.Object
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.object.tostring
+  name: ToString()
+  nameWithType: object.ToString()
+  fullName: object.ToString()
+  nameWithType.vb: Object.ToString()
+  fullName.vb: Object.ToString()
+  spec.csharp:
+  - uid: System.Object.ToString
+    name: ToString
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object.tostring
+  - name: (
+  - name: )
+  spec.vb:
+  - uid: System.Object.ToString
+    name: ToString
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object.tostring
+  - name: (
+  - name: )
+- uid: System
+  commentId: N:System
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system
+  name: System
+  nameWithType: System
+  fullName: System
+- uid: API.DTO.MahaiUpdateDto.Id*
+  commentId: Overload:API.DTO.MahaiUpdateDto.Id
+  href: API.DTO.MahaiUpdateDto.html#API_DTO_MahaiUpdateDto_Id
+  name: Id
+  nameWithType: MahaiUpdateDto.Id
+  fullName: API.DTO.MahaiUpdateDto.Id
+- uid: System.Int32
+  commentId: T:System.Int32
+  parent: System
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.int32
+  name: int
+  nameWithType: int
+  fullName: int
+  nameWithType.vb: Integer
+  fullName.vb: Integer
+  name.vb: Integer
+- uid: API.DTO.MahaiUpdateDto.MahaiZenbakia*
+  commentId: Overload:API.DTO.MahaiUpdateDto.MahaiZenbakia
+  href: API.DTO.MahaiUpdateDto.html#API_DTO_MahaiUpdateDto_MahaiZenbakia
+  name: MahaiZenbakia
+  nameWithType: MahaiUpdateDto.MahaiZenbakia
+  fullName: API.DTO.MahaiUpdateDto.MahaiZenbakia
+- uid: API.DTO.MahaiUpdateDto.PertsonaMax*
+  commentId: Overload:API.DTO.MahaiUpdateDto.PertsonaMax
+  href: API.DTO.MahaiUpdateDto.html#API_DTO_MahaiUpdateDto_PertsonaMax
+  name: PertsonaMax
+  nameWithType: MahaiUpdateDto.PertsonaMax
+  fullName: API.DTO.MahaiUpdateDto.PertsonaMax

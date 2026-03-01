@@ -1,0 +1,63 @@
+{
+  "$schema": "https://raw.githubusercontent.com/dotnet/docfx/main/schemas/docfx.schema.json",
+  "metadata": [
+    {
+      "src": [
+        {
+          "src": "../4Entrega-APIDokumentazioa",
+          "files": [
+            "**/*.sln",
+            "**/*.csproj"
+          ]
+        }
+      ],
+      "dest": "api",
+      "properties": {
+        "Configuration": "Debug",
+        "TargetFramework": "net8.0"
+      }
+    }
+    ,
+    {
+      "src": [
+        {
+          "src": "../4Entrega-APIDokumentazioa/bin/Debug/net8.0",
+          "files": [
+            "**/*.dll"
+          ]
+        }
+      ],
+      "dest": "api-assemblies"
+    }
+  ],
+  "build": {
+    "content": [
+      {
+        "files": [
+          "**/*.{md,yml}"
+        ],
+        "exclude": [
+          "_site/**"
+        ]
+      }
+    ],
+    "resource": [
+      {
+        "files": [
+          "images/**"
+        ]
+      }
+    ],
+    "output": "_site",
+    "template": [
+      "default",
+      "modern"
+    ],
+    "globalMetadata": {
+      "_appName": "ApiDokumentazioa",
+      "_appTitle": "ApiDokumentazioa",
+      "_enableSearch": true,
+      "pdf": true
+    }
+  }
+}

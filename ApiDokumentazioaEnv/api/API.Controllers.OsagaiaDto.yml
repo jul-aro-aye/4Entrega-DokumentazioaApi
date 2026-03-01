@@ -1,0 +1,558 @@
+### YamlMime:ManagedReference
+items:
+- uid: API.Controllers.OsagaiaDto
+  commentId: T:API.Controllers.OsagaiaDto
+  id: OsagaiaDto
+  parent: API.Controllers
+  children:
+  - API.Controllers.OsagaiaDto.AzkenPrezioa
+  - API.Controllers.OsagaiaDto.Eskatu
+  - API.Controllers.OsagaiaDto.GutxienekoStock
+  - API.Controllers.OsagaiaDto.Id
+  - API.Controllers.OsagaiaDto.Izena
+  - API.Controllers.OsagaiaDto.Stock
+  langs:
+  - csharp
+  - vb
+  name: OsagaiaDto
+  nameWithType: OsagaiaDto
+  fullName: API.Controllers.OsagaiaDto
+  type: Class
+  source:
+    remote:
+      path: Controllers/OsagaiakController.cs
+      branch: master
+      repo: https://github.com/Alain-Afonso-Redondo/4Entrega-APIDokumentazioa.git
+    id: OsagaiaDto
+    path: ../4Entrega-APIDokumentazioa/Controllers/OsagaiakController.cs
+    startLine: 359
+  assemblies:
+  - API
+  namespace: API.Controllers
+  syntax:
+    content: public class OsagaiaDto
+    content.vb: Public Class OsagaiaDto
+  inheritance:
+  - System.Object
+  inheritedMembers:
+  - System.Object.Equals(System.Object)
+  - System.Object.Equals(System.Object,System.Object)
+  - System.Object.GetHashCode
+  - System.Object.GetType
+  - System.Object.MemberwiseClone
+  - System.Object.ReferenceEquals(System.Object,System.Object)
+  - System.Object.ToString
+- uid: API.Controllers.OsagaiaDto.Id
+  commentId: P:API.Controllers.OsagaiaDto.Id
+  id: Id
+  parent: API.Controllers.OsagaiaDto
+  langs:
+  - csharp
+  - vb
+  name: Id
+  nameWithType: OsagaiaDto.Id
+  fullName: API.Controllers.OsagaiaDto.Id
+  type: Property
+  source:
+    remote:
+      path: Controllers/OsagaiakController.cs
+      branch: master
+      repo: https://github.com/Alain-Afonso-Redondo/4Entrega-APIDokumentazioa.git
+    id: Id
+    path: ../4Entrega-APIDokumentazioa/Controllers/OsagaiakController.cs
+    startLine: 361
+  assemblies:
+  - API
+  namespace: API.Controllers
+  syntax:
+    content: public int Id { get; set; }
+    parameters: []
+    return:
+      type: System.Int32
+    content.vb: Public Property Id As Integer
+  overload: API.Controllers.OsagaiaDto.Id*
+- uid: API.Controllers.OsagaiaDto.Izena
+  commentId: P:API.Controllers.OsagaiaDto.Izena
+  id: Izena
+  parent: API.Controllers.OsagaiaDto
+  langs:
+  - csharp
+  - vb
+  name: Izena
+  nameWithType: OsagaiaDto.Izena
+  fullName: API.Controllers.OsagaiaDto.Izena
+  type: Property
+  source:
+    remote:
+      path: Controllers/OsagaiakController.cs
+      branch: master
+      repo: https://github.com/Alain-Afonso-Redondo/4Entrega-APIDokumentazioa.git
+    id: Izena
+    path: ../4Entrega-APIDokumentazioa/Controllers/OsagaiakController.cs
+    startLine: 362
+  assemblies:
+  - API
+  namespace: API.Controllers
+  syntax:
+    content: public string Izena { get; set; }
+    parameters: []
+    return:
+      type: System.String
+    content.vb: Public Property Izena As String
+  overload: API.Controllers.OsagaiaDto.Izena*
+- uid: API.Controllers.OsagaiaDto.AzkenPrezioa
+  commentId: P:API.Controllers.OsagaiaDto.AzkenPrezioa
+  id: AzkenPrezioa
+  parent: API.Controllers.OsagaiaDto
+  langs:
+  - csharp
+  - vb
+  name: AzkenPrezioa
+  nameWithType: OsagaiaDto.AzkenPrezioa
+  fullName: API.Controllers.OsagaiaDto.AzkenPrezioa
+  type: Property
+  source:
+    remote:
+      path: Controllers/OsagaiakController.cs
+      branch: master
+      repo: https://github.com/Alain-Afonso-Redondo/4Entrega-APIDokumentazioa.git
+    id: AzkenPrezioa
+    path: ../4Entrega-APIDokumentazioa/Controllers/OsagaiakController.cs
+    startLine: 363
+  assemblies:
+  - API
+  namespace: API.Controllers
+  syntax:
+    content: public double AzkenPrezioa { get; set; }
+    parameters: []
+    return:
+      type: System.Double
+    content.vb: Public Property AzkenPrezioa As Double
+  overload: API.Controllers.OsagaiaDto.AzkenPrezioa*
+- uid: API.Controllers.OsagaiaDto.Stock
+  commentId: P:API.Controllers.OsagaiaDto.Stock
+  id: Stock
+  parent: API.Controllers.OsagaiaDto
+  langs:
+  - csharp
+  - vb
+  name: Stock
+  nameWithType: OsagaiaDto.Stock
+  fullName: API.Controllers.OsagaiaDto.Stock
+  type: Property
+  source:
+    remote:
+      path: Controllers/OsagaiakController.cs
+      branch: master
+      repo: https://github.com/Alain-Afonso-Redondo/4Entrega-APIDokumentazioa.git
+    id: Stock
+    path: ../4Entrega-APIDokumentazioa/Controllers/OsagaiakController.cs
+    startLine: 364
+  assemblies:
+  - API
+  namespace: API.Controllers
+  syntax:
+    content: public int Stock { get; set; }
+    parameters: []
+    return:
+      type: System.Int32
+    content.vb: Public Property Stock As Integer
+  overload: API.Controllers.OsagaiaDto.Stock*
+- uid: API.Controllers.OsagaiaDto.GutxienekoStock
+  commentId: P:API.Controllers.OsagaiaDto.GutxienekoStock
+  id: GutxienekoStock
+  parent: API.Controllers.OsagaiaDto
+  langs:
+  - csharp
+  - vb
+  name: GutxienekoStock
+  nameWithType: OsagaiaDto.GutxienekoStock
+  fullName: API.Controllers.OsagaiaDto.GutxienekoStock
+  type: Property
+  source:
+    remote:
+      path: Controllers/OsagaiakController.cs
+      branch: master
+      repo: https://github.com/Alain-Afonso-Redondo/4Entrega-APIDokumentazioa.git
+    id: GutxienekoStock
+    path: ../4Entrega-APIDokumentazioa/Controllers/OsagaiakController.cs
+    startLine: 365
+  assemblies:
+  - API
+  namespace: API.Controllers
+  syntax:
+    content: public int GutxienekoStock { get; set; }
+    parameters: []
+    return:
+      type: System.Int32
+    content.vb: Public Property GutxienekoStock As Integer
+  overload: API.Controllers.OsagaiaDto.GutxienekoStock*
+- uid: API.Controllers.OsagaiaDto.Eskatu
+  commentId: P:API.Controllers.OsagaiaDto.Eskatu
+  id: Eskatu
+  parent: API.Controllers.OsagaiaDto
+  langs:
+  - csharp
+  - vb
+  name: Eskatu
+  nameWithType: OsagaiaDto.Eskatu
+  fullName: API.Controllers.OsagaiaDto.Eskatu
+  type: Property
+  source:
+    remote:
+      path: Controllers/OsagaiakController.cs
+      branch: master
+      repo: https://github.com/Alain-Afonso-Redondo/4Entrega-APIDokumentazioa.git
+    id: Eskatu
+    path: ../4Entrega-APIDokumentazioa/Controllers/OsagaiakController.cs
+    startLine: 366
+  assemblies:
+  - API
+  namespace: API.Controllers
+  syntax:
+    content: public bool Eskatu { get; set; }
+    parameters: []
+    return:
+      type: System.Boolean
+    content.vb: Public Property Eskatu As Boolean
+  overload: API.Controllers.OsagaiaDto.Eskatu*
+references:
+- uid: API.Controllers
+  commentId: N:API.Controllers
+  href: API.html
+  name: API.Controllers
+  nameWithType: API.Controllers
+  fullName: API.Controllers
+  spec.csharp:
+  - uid: API
+    name: API
+    href: API.html
+  - name: .
+  - uid: API.Controllers
+    name: Controllers
+    href: API.Controllers.html
+  spec.vb:
+  - uid: API
+    name: API
+    href: API.html
+  - name: .
+  - uid: API.Controllers
+    name: Controllers
+    href: API.Controllers.html
+- uid: System.Object
+  commentId: T:System.Object
+  parent: System
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.object
+  name: object
+  nameWithType: object
+  fullName: object
+  nameWithType.vb: Object
+  fullName.vb: Object
+  name.vb: Object
+- uid: System.Object.Equals(System.Object)
+  commentId: M:System.Object.Equals(System.Object)
+  parent: System.Object
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.object.equals#system-object-equals(system-object)
+  name: Equals(object)
+  nameWithType: object.Equals(object)
+  fullName: object.Equals(object)
+  nameWithType.vb: Object.Equals(Object)
+  fullName.vb: Object.Equals(Object)
+  name.vb: Equals(Object)
+  spec.csharp:
+  - uid: System.Object.Equals(System.Object)
+    name: Equals
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object.equals#system-object-equals(system-object)
+  - name: (
+  - uid: System.Object
+    name: object
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object
+  - name: )
+  spec.vb:
+  - uid: System.Object.Equals(System.Object)
+    name: Equals
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object.equals#system-object-equals(system-object)
+  - name: (
+  - uid: System.Object
+    name: Object
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object
+  - name: )
+- uid: System.Object.Equals(System.Object,System.Object)
+  commentId: M:System.Object.Equals(System.Object,System.Object)
+  parent: System.Object
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.object.equals#system-object-equals(system-object-system-object)
+  name: Equals(object, object)
+  nameWithType: object.Equals(object, object)
+  fullName: object.Equals(object, object)
+  nameWithType.vb: Object.Equals(Object, Object)
+  fullName.vb: Object.Equals(Object, Object)
+  name.vb: Equals(Object, Object)
+  spec.csharp:
+  - uid: System.Object.Equals(System.Object,System.Object)
+    name: Equals
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object.equals#system-object-equals(system-object-system-object)
+  - name: (
+  - uid: System.Object
+    name: object
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object
+  - name: ','
+  - name: " "
+  - uid: System.Object
+    name: object
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object
+  - name: )
+  spec.vb:
+  - uid: System.Object.Equals(System.Object,System.Object)
+    name: Equals
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object.equals#system-object-equals(system-object-system-object)
+  - name: (
+  - uid: System.Object
+    name: Object
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object
+  - name: ','
+  - name: " "
+  - uid: System.Object
+    name: Object
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object
+  - name: )
+- uid: System.Object.GetHashCode
+  commentId: M:System.Object.GetHashCode
+  parent: System.Object
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.object.gethashcode
+  name: GetHashCode()
+  nameWithType: object.GetHashCode()
+  fullName: object.GetHashCode()
+  nameWithType.vb: Object.GetHashCode()
+  fullName.vb: Object.GetHashCode()
+  spec.csharp:
+  - uid: System.Object.GetHashCode
+    name: GetHashCode
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object.gethashcode
+  - name: (
+  - name: )
+  spec.vb:
+  - uid: System.Object.GetHashCode
+    name: GetHashCode
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object.gethashcode
+  - name: (
+  - name: )
+- uid: System.Object.GetType
+  commentId: M:System.Object.GetType
+  parent: System.Object
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.object.gettype
+  name: GetType()
+  nameWithType: object.GetType()
+  fullName: object.GetType()
+  nameWithType.vb: Object.GetType()
+  fullName.vb: Object.GetType()
+  spec.csharp:
+  - uid: System.Object.GetType
+    name: GetType
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object.gettype
+  - name: (
+  - name: )
+  spec.vb:
+  - uid: System.Object.GetType
+    name: GetType
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object.gettype
+  - name: (
+  - name: )
+- uid: System.Object.MemberwiseClone
+  commentId: M:System.Object.MemberwiseClone
+  parent: System.Object
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.object.memberwiseclone
+  name: MemberwiseClone()
+  nameWithType: object.MemberwiseClone()
+  fullName: object.MemberwiseClone()
+  nameWithType.vb: Object.MemberwiseClone()
+  fullName.vb: Object.MemberwiseClone()
+  spec.csharp:
+  - uid: System.Object.MemberwiseClone
+    name: MemberwiseClone
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object.memberwiseclone
+  - name: (
+  - name: )
+  spec.vb:
+  - uid: System.Object.MemberwiseClone
+    name: MemberwiseClone
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object.memberwiseclone
+  - name: (
+  - name: )
+- uid: System.Object.ReferenceEquals(System.Object,System.Object)
+  commentId: M:System.Object.ReferenceEquals(System.Object,System.Object)
+  parent: System.Object
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.object.referenceequals
+  name: ReferenceEquals(object, object)
+  nameWithType: object.ReferenceEquals(object, object)
+  fullName: object.ReferenceEquals(object, object)
+  nameWithType.vb: Object.ReferenceEquals(Object, Object)
+  fullName.vb: Object.ReferenceEquals(Object, Object)
+  name.vb: ReferenceEquals(Object, Object)
+  spec.csharp:
+  - uid: System.Object.ReferenceEquals(System.Object,System.Object)
+    name: ReferenceEquals
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object.referenceequals
+  - name: (
+  - uid: System.Object
+    name: object
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object
+  - name: ','
+  - name: " "
+  - uid: System.Object
+    name: object
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object
+  - name: )
+  spec.vb:
+  - uid: System.Object.ReferenceEquals(System.Object,System.Object)
+    name: ReferenceEquals
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object.referenceequals
+  - name: (
+  - uid: System.Object
+    name: Object
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object
+  - name: ','
+  - name: " "
+  - uid: System.Object
+    name: Object
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object
+  - name: )
+- uid: System.Object.ToString
+  commentId: M:System.Object.ToString
+  parent: System.Object
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.object.tostring
+  name: ToString()
+  nameWithType: object.ToString()
+  fullName: object.ToString()
+  nameWithType.vb: Object.ToString()
+  fullName.vb: Object.ToString()
+  spec.csharp:
+  - uid: System.Object.ToString
+    name: ToString
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object.tostring
+  - name: (
+  - name: )
+  spec.vb:
+  - uid: System.Object.ToString
+    name: ToString
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object.tostring
+  - name: (
+  - name: )
+- uid: System
+  commentId: N:System
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system
+  name: System
+  nameWithType: System
+  fullName: System
+- uid: API.Controllers.OsagaiaDto.Id*
+  commentId: Overload:API.Controllers.OsagaiaDto.Id
+  href: API.Controllers.OsagaiaDto.html#API_Controllers_OsagaiaDto_Id
+  name: Id
+  nameWithType: OsagaiaDto.Id
+  fullName: API.Controllers.OsagaiaDto.Id
+- uid: System.Int32
+  commentId: T:System.Int32
+  parent: System
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.int32
+  name: int
+  nameWithType: int
+  fullName: int
+  nameWithType.vb: Integer
+  fullName.vb: Integer
+  name.vb: Integer
+- uid: API.Controllers.OsagaiaDto.Izena*
+  commentId: Overload:API.Controllers.OsagaiaDto.Izena
+  href: API.Controllers.OsagaiaDto.html#API_Controllers_OsagaiaDto_Izena
+  name: Izena
+  nameWithType: OsagaiaDto.Izena
+  fullName: API.Controllers.OsagaiaDto.Izena
+- uid: System.String
+  commentId: T:System.String
+  parent: System
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.string
+  name: string
+  nameWithType: string
+  fullName: string
+  nameWithType.vb: String
+  fullName.vb: String
+  name.vb: String
+- uid: API.Controllers.OsagaiaDto.AzkenPrezioa*
+  commentId: Overload:API.Controllers.OsagaiaDto.AzkenPrezioa
+  href: API.Controllers.OsagaiaDto.html#API_Controllers_OsagaiaDto_AzkenPrezioa
+  name: AzkenPrezioa
+  nameWithType: OsagaiaDto.AzkenPrezioa
+  fullName: API.Controllers.OsagaiaDto.AzkenPrezioa
+- uid: System.Double
+  commentId: T:System.Double
+  parent: System
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.double
+  name: double
+  nameWithType: double
+  fullName: double
+  nameWithType.vb: Double
+  fullName.vb: Double
+  name.vb: Double
+- uid: API.Controllers.OsagaiaDto.Stock*
+  commentId: Overload:API.Controllers.OsagaiaDto.Stock
+  href: API.Controllers.OsagaiaDto.html#API_Controllers_OsagaiaDto_Stock
+  name: Stock
+  nameWithType: OsagaiaDto.Stock
+  fullName: API.Controllers.OsagaiaDto.Stock
+- uid: API.Controllers.OsagaiaDto.GutxienekoStock*
+  commentId: Overload:API.Controllers.OsagaiaDto.GutxienekoStock
+  href: API.Controllers.OsagaiaDto.html#API_Controllers_OsagaiaDto_GutxienekoStock
+  name: GutxienekoStock
+  nameWithType: OsagaiaDto.GutxienekoStock
+  fullName: API.Controllers.OsagaiaDto.GutxienekoStock
+- uid: API.Controllers.OsagaiaDto.Eskatu*
+  commentId: Overload:API.Controllers.OsagaiaDto.Eskatu
+  href: API.Controllers.OsagaiaDto.html#API_Controllers_OsagaiaDto_Eskatu
+  name: Eskatu
+  nameWithType: OsagaiaDto.Eskatu
+  fullName: API.Controllers.OsagaiaDto.Eskatu
+- uid: System.Boolean
+  commentId: T:System.Boolean
+  parent: System
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.boolean
+  name: bool
+  nameWithType: bool
+  fullName: bool
+  nameWithType.vb: Boolean
+  fullName.vb: Boolean
+  name.vb: Boolean
